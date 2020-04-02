@@ -6,9 +6,8 @@ fill in details here
 
 here are the two welcome packets we send out - it's useful to have read these to understand how it works today so you can have the proper context when thinking about features you're working on or thinking up _NEW_ features yet to be discovered!
 
-- general volunteer welcome packet: https://docs.google.com/document/d/1ZjeLN1sxb7rh_SZUZ0_zcRdcWHUqJosxkfuETZyLRX8/edit
 - state leader packet: https://drive.google.com/open?id=1W1PH8s8a8igKxmRJXOn91whb3qb0rhcbpEgee4Z4RPg
-- national volunteer packet: https://docs.google.com/document/d/1ZjeLN1sxb7rh_SZUZ0_zcRdcWHUqJosxkfuETZyLRX8/edit#
+- national volunteer packet (internal/back end): https://docs.google.com/document/d/1ZjeLN1sxb7rh_SZUZ0_zcRdcWHUqJosxkfuETZyLRX8/edit#
 
 ### state leads
 State leads do a lot of things. Some of which are:
