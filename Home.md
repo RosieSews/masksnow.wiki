@@ -1,1 +1,28 @@
-Welcome to the masksnow wiki!
+# masksNOW.org's overview
+
+fill in details here
+
+## operational roles
+
+here are the two welcome packets we send out - it's useful to have read these to understand how it works today so you can have the proper context when thinking about features you're working on or thinking up _NEW_ features yet to be discovered!
+
+- general volunteer welcome packet: https://docs.google.com/document/d/1ZjeLN1sxb7rh_SZUZ0_zcRdcWHUqJosxkfuETZyLRX8/edit
+- state leader packet: https://drive.google.com/open?id=1W1PH8s8a8igKxmRJXOn91whb3qb0rhcbpEgee4Z4RPg
+- national volunteer packet: https://docs.google.com/document/d/1ZjeLN1sxb7rh_SZUZ0_zcRdcWHUqJosxkfuETZyLRX8/edit#
+
+### state leads
+State leads do a lot of things. Some of which are:
+1. Onboard new volunteers
+2. provide orders to sewists to fulfill.
+3. connect distributors with sewists and facilities
+4. more...
+
+### sewists
+These people want to access updated pattern packets and get what is essentially an order to fulfill
+
+### donor (supplies)
+These people have supplies such as thread, material, etc...
+
+### distributors
+These volunteers hear word from the lead to go pick up/drop off supplies or completed masks at facilities
+
