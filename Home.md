@@ -1,6 +1,14 @@
 # masksNOW.org's overview
 
-fill in details here
+Key metrics worth paying attention to:
+1. total masks delivered
+2. daily masks delivered
+3. total volunteers
+4. total active volunteers
+5. weekly volunteer growth
+6. total facilities requesting masks
+7. total open mask demand
+8 - others?...
 
 ## operational roles
 
