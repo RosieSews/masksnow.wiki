@@ -22,9 +22,17 @@ These people want to access updated pattern packets and get what is essentially 
 
 ### donor (supplies)
 These people have supplies such as thread, material, etc...
+It is important to note that these can be somewhat large donors. Providing hundreds of yards of fabric.
 
 ### distributors
 These volunteers hear word from the lead to go pick up/drop off supplies or completed masks at facilities
 
 ### volunteers needed
 We need volunteers who can do things. See here: https://docs.google.com/document/d/1JJNrPswxznGHsOI26stysEphJXv6JBxS8uE_JV-1Tz0/edit
+
+## Facilities in need
+Facilities of all types have signed up through our simple (and somewhat clunky) process to ask for sewn masks. An in-exhaustive list is below:
+- Hospitals
+- clinics
+- pharmacies
+- Please add more when we know more
