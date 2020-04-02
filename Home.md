@@ -8,6 +8,7 @@ here are the two welcome packets we send out - it's useful to have read these to
 
 - state leader packet: https://drive.google.com/open?id=1W1PH8s8a8igKxmRJXOn91whb3qb0rhcbpEgee4Z4RPg
 - national volunteer packet (internal/back end): https://docs.google.com/document/d/1ZjeLN1sxb7rh_SZUZ0_zcRdcWHUqJosxkfuETZyLRX8/edit#
+- department slack channels & main volunteers who will know the things: https://docs.google.com/document/d/1AM7CIIzPFFgHz_llOPyTC5q2NTLqOgJwB-VeIkBd0P4/edit
 
 ### state leads
 State leads do a lot of things. Some of which are:
