@@ -44,3 +44,8 @@ Facilities of all types have signed up through our simple (and somewhat clunky) 
 - clinics
 - pharmacies
 - Please add more when we know more
+
+## Stuff we need to build
+* Native forms for volunteer and mask request pages
+* Better email system that allows leads to email the appropriate views w/o using shared SendGrid
+* more, will think of later
